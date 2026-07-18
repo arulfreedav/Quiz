@@ -1,0 +1,3222 @@
+[
+  {
+    "id": "B1",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 6 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at most 3.",
+    "parameters": {
+      "n": 6,
+      "p": 0.5,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B2",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.01. If 10 data packets are transmitted, find the probability that more than 2.",
+    "parameters": {
+      "n": 10,
+      "p": 0.01,
+      "x": 2
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B3",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.04. For a batch of 13 transactions, find the probability that at most 2.",
+    "parameters": {
+      "n": 13,
+      "p": 0.04,
+      "x": 2
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B4",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.05. If 16 data packets are transmitted, find the probability that more than 1.",
+    "parameters": {
+      "n": 16,
+      "p": 0.05,
+      "x": 1
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B5",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.05. If 19 data packets are transmitted, find the probability that at most 7.",
+    "parameters": {
+      "n": 19,
+      "p": 0.05,
+      "x": 7
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B6",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.08. For a batch of 30 transactions, find the probability that at most 1.",
+    "parameters": {
+      "n": 30,
+      "p": 0.08,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B7",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 11 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at most 5.",
+    "parameters": {
+      "n": 11,
+      "p": 0.5,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B8",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.03. If 20 data packets are transmitted, find the probability that exactly 2.",
+    "parameters": {
+      "n": 20,
+      "p": 0.03,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B9",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.09. For a batch of 15 transactions, find the probability that more than 6.",
+    "parameters": {
+      "n": 15,
+      "p": 0.09,
+      "x": 6
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B10",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.12. In a random trial of 8 patients, find the probability that exactly 5.",
+    "parameters": {
+      "n": 8,
+      "p": 0.12,
+      "x": 5
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B11",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.12. For a batch of 14 transactions, find the probability that more than 5.",
+    "parameters": {
+      "n": 14,
+      "p": 0.12,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B12",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.06. In a random trial of 11 patients, find the probability that at most 1.",
+    "parameters": {
+      "n": 11,
+      "p": 0.06,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B13",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.08. In a random trial of 9 patients, find the probability that less than 2.",
+    "parameters": {
+      "n": 9,
+      "p": 0.08,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B14",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.15. In a random trial of 15 patients, find the probability that at most 6.",
+    "parameters": {
+      "n": 15,
+      "p": 0.15,
+      "x": 6
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B15",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.08. In a random trial of 13 patients, find the probability that exactly 5.",
+    "parameters": {
+      "n": 13,
+      "p": 0.08,
+      "x": 5
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B16",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.06. Out of 15 transmissions, find the probability that at most 4.",
+    "parameters": {
+      "n": 15,
+      "p": 0.06,
+      "x": 4
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B17",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.08. For a batch of 24 transactions, find the probability that at least 4.",
+    "parameters": {
+      "n": 24,
+      "p": 0.08,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B18",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.08. If a random sample of 17 bulbs is selected, find the probability that at least 1.",
+    "parameters": {
+      "n": 17,
+      "p": 0.08,
+      "x": 1
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B19",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.05. For a batch of 20 transactions, find the probability that more than 4.",
+    "parameters": {
+      "n": 20,
+      "p": 0.05,
+      "x": 4
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B20",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 10 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is less than 8.",
+    "parameters": {
+      "n": 10,
+      "p": 0.5,
+      "x": 8
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B21",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 12 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at most 5.",
+    "parameters": {
+      "n": 12,
+      "p": 0.5,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B22",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.05. If 19 data packets are transmitted, find the probability that more than 5.",
+    "parameters": {
+      "n": 19,
+      "p": 0.05,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B23",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.1. For a batch of 30 transactions, find the probability that at most 6.",
+    "parameters": {
+      "n": 30,
+      "p": 0.1,
+      "x": 6
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B24",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.04. If 16 data packets are transmitted, find the probability that exactly 2.",
+    "parameters": {
+      "n": 16,
+      "p": 0.04,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B25",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.07. If a random sample of 14 bulbs is selected, find the probability that less than 3.",
+    "parameters": {
+      "n": 14,
+      "p": 0.07,
+      "x": 3
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B26",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.05. Out of 12 transmissions, find the probability that more than 7.",
+    "parameters": {
+      "n": 12,
+      "p": 0.05,
+      "x": 7
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B27",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.08. For a batch of 28 transactions, find the probability that exactly 1.",
+    "parameters": {
+      "n": 28,
+      "p": 0.08,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B28",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 9 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at least 2.",
+    "parameters": {
+      "n": 9,
+      "p": 0.5,
+      "x": 2
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B29",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.11. For a batch of 17 transactions, find the probability that at least 1.",
+    "parameters": {
+      "n": 17,
+      "p": 0.11,
+      "x": 1
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B30",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.06. Out of 15 transmissions, find the probability that at least 2.",
+    "parameters": {
+      "n": 15,
+      "p": 0.06,
+      "x": 2
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B31",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 8 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at most 3.",
+    "parameters": {
+      "n": 8,
+      "p": 0.5,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B32",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.06. Out of 10 transmissions, find the probability that less than 6.",
+    "parameters": {
+      "n": 10,
+      "p": 0.06,
+      "x": 6
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B33",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.04. If a random sample of 13 bulbs is selected, find the probability that at most 5.",
+    "parameters": {
+      "n": 13,
+      "p": 0.04,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B34",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.06. If a random sample of 17 bulbs is selected, find the probability that exactly 2.",
+    "parameters": {
+      "n": 17,
+      "p": 0.06,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B35",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 12 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at most 3.",
+    "parameters": {
+      "n": 12,
+      "p": 0.5,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B36",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 12 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is more than 5.",
+    "parameters": {
+      "n": 12,
+      "p": 0.5,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B37",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.03. Out of 23 transmissions, find the probability that at least 4.",
+    "parameters": {
+      "n": 23,
+      "p": 0.03,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B38",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.11. For a batch of 23 transactions, find the probability that exactly 8.",
+    "parameters": {
+      "n": 23,
+      "p": 0.11,
+      "x": 8
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B39",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.01. If 11 data packets are transmitted, find the probability that exactly 6.",
+    "parameters": {
+      "n": 11,
+      "p": 0.01,
+      "x": 6
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B40",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.06. Out of 17 transmissions, find the probability that exactly 4.",
+    "parameters": {
+      "n": 17,
+      "p": 0.06,
+      "x": 4
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B41",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.03. If a random sample of 11 bulbs is selected, find the probability that exactly 2.",
+    "parameters": {
+      "n": 11,
+      "p": 0.03,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B42",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.13. In a random trial of 9 patients, find the probability that at least 4.",
+    "parameters": {
+      "n": 9,
+      "p": 0.13,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B43",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 12 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is more than 3.",
+    "parameters": {
+      "n": 12,
+      "p": 0.5,
+      "x": 3
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B44",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.03. Out of 25 transmissions, find the probability that less than 8.",
+    "parameters": {
+      "n": 25,
+      "p": 0.03,
+      "x": 8
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B45",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.01. If 9 data packets are transmitted, find the probability that at least 7.",
+    "parameters": {
+      "n": 9,
+      "p": 0.01,
+      "x": 7
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B46",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.11. For a batch of 25 transactions, find the probability that exactly 1.",
+    "parameters": {
+      "n": 25,
+      "p": 0.11,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B47",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.07. If a random sample of 22 bulbs is selected, find the probability that exactly 6.",
+    "parameters": {
+      "n": 22,
+      "p": 0.07,
+      "x": 6
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B48",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.02. If 11 data packets are transmitted, find the probability that at most 8.",
+    "parameters": {
+      "n": 11,
+      "p": 0.02,
+      "x": 8
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B49",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.08. For a batch of 17 transactions, find the probability that at most 8.",
+    "parameters": {
+      "n": 17,
+      "p": 0.08,
+      "x": 8
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B50",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.08. If a random sample of 24 bulbs is selected, find the probability that exactly 2.",
+    "parameters": {
+      "n": 24,
+      "p": 0.08,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B51",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 5 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at most 2.",
+    "parameters": {
+      "n": 5,
+      "p": 0.5,
+      "x": 2
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B52",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.11. For a batch of 27 transactions, find the probability that less than 4.",
+    "parameters": {
+      "n": 27,
+      "p": 0.11,
+      "x": 4
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B53",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.05. If a random sample of 15 bulbs is selected, find the probability that less than 1.",
+    "parameters": {
+      "n": 15,
+      "p": 0.05,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B54",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.09. In a random trial of 15 patients, find the probability that more than 7.",
+    "parameters": {
+      "n": 15,
+      "p": 0.09,
+      "x": 7
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B55",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 12 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at least 4.",
+    "parameters": {
+      "n": 12,
+      "p": 0.5,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B56",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.05. If 8 data packets are transmitted, find the probability that more than 6.",
+    "parameters": {
+      "n": 8,
+      "p": 0.05,
+      "x": 6
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B57",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.02. If a random sample of 20 bulbs is selected, find the probability that more than 1.",
+    "parameters": {
+      "n": 20,
+      "p": 0.02,
+      "x": 1
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B58",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.12. For a batch of 28 transactions, find the probability that exactly 3.",
+    "parameters": {
+      "n": 28,
+      "p": 0.12,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B59",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.08. Out of 12 transmissions, find the probability that exactly 3.",
+    "parameters": {
+      "n": 12,
+      "p": 0.08,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B60",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.07. Out of 12 transmissions, find the probability that less than 4.",
+    "parameters": {
+      "n": 12,
+      "p": 0.07,
+      "x": 4
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B61",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.06. If a random sample of 17 bulbs is selected, find the probability that more than 1.",
+    "parameters": {
+      "n": 17,
+      "p": 0.06,
+      "x": 1
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B62",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.07. If a random sample of 23 bulbs is selected, find the probability that at least 6.",
+    "parameters": {
+      "n": 23,
+      "p": 0.07,
+      "x": 6
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B63",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.03. If 18 data packets are transmitted, find the probability that at least 4.",
+    "parameters": {
+      "n": 18,
+      "p": 0.03,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B64",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.08. For a batch of 16 transactions, find the probability that at least 8.",
+    "parameters": {
+      "n": 16,
+      "p": 0.08,
+      "x": 8
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B65",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.05. If a random sample of 10 bulbs is selected, find the probability that exactly 2.",
+    "parameters": {
+      "n": 10,
+      "p": 0.05,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B66",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.06. Out of 16 transmissions, find the probability that at most 5.",
+    "parameters": {
+      "n": 16,
+      "p": 0.06,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B67",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.08. In a random trial of 9 patients, find the probability that at least 6.",
+    "parameters": {
+      "n": 9,
+      "p": 0.08,
+      "x": 6
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B68",
+    "distribution": "Binomial",
+    "text": "In a cloud data center, the probability of a data packet being lost or corrupted during transmission is 0.05. If 15 data packets are transmitted, find the probability that more than 5.",
+    "parameters": {
+      "n": 15,
+      "p": 0.05,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "B69",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 5 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at most 1.",
+    "parameters": {
+      "n": 5,
+      "p": 0.5,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B70",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.06. In a random trial of 9 patients, find the probability that at least 3.",
+    "parameters": {
+      "n": 9,
+      "p": 0.06,
+      "x": 3
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B71",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.1. In a random trial of 11 patients, find the probability that at least 4.",
+    "parameters": {
+      "n": 11,
+      "p": 0.1,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B72",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.04. Out of 25 transmissions, find the probability that exactly 1.",
+    "parameters": {
+      "n": 25,
+      "p": 0.04,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B73",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 11 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is exactly 1.",
+    "parameters": {
+      "n": 11,
+      "p": 0.5,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B74",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.15. In a random trial of 10 patients, find the probability that at most 5.",
+    "parameters": {
+      "n": 10,
+      "p": 0.15,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B75",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 12 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is exactly 1.",
+    "parameters": {
+      "n": 12,
+      "p": 0.5,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B76",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.06. If a random sample of 14 bulbs is selected, find the probability that at least 1.",
+    "parameters": {
+      "n": 14,
+      "p": 0.06,
+      "x": 1
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B77",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.05. Out of 14 transmissions, find the probability that exactly 3.",
+    "parameters": {
+      "n": 14,
+      "p": 0.05,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B78",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.05. In a random trial of 13 patients, find the probability that at most 6.",
+    "parameters": {
+      "n": 13,
+      "p": 0.05,
+      "x": 6
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B79",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 8 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is more than 3.",
+    "parameters": {
+      "n": 8,
+      "p": 0.5,
+      "x": 3
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B80",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.07. For a batch of 16 transactions, find the probability that at most 3.",
+    "parameters": {
+      "n": 16,
+      "p": 0.07,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B81",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.06. For a batch of 12 transactions, find the probability that less than 6.",
+    "parameters": {
+      "n": 12,
+      "p": 0.06,
+      "x": 6
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B82",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 8 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is exactly 2.",
+    "parameters": {
+      "n": 8,
+      "p": 0.5,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B83",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.11. For a batch of 13 transactions, find the probability that at most 4.",
+    "parameters": {
+      "n": 13,
+      "p": 0.11,
+      "x": 4
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B84",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.08. For a batch of 23 transactions, find the probability that at most 4.",
+    "parameters": {
+      "n": 23,
+      "p": 0.08,
+      "x": 4
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B85",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.05. If a random sample of 16 bulbs is selected, find the probability that at least 6.",
+    "parameters": {
+      "n": 16,
+      "p": 0.05,
+      "x": 6
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B86",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.04. If a random sample of 18 bulbs is selected, find the probability that more than 7.",
+    "parameters": {
+      "n": 18,
+      "p": 0.04,
+      "x": 7
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B87",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.06. In a random trial of 8 patients, find the probability that at most 3.",
+    "parameters": {
+      "n": 8,
+      "p": 0.06,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "B88",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.02. Out of 18 transmissions, find the probability that more than 2.",
+    "parameters": {
+      "n": 18,
+      "p": 0.02,
+      "x": 2
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B89",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.09. For a batch of 23 transactions, find the probability that more than 7.",
+    "parameters": {
+      "n": 23,
+      "p": 0.09,
+      "x": 7
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B90",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.05. Out of 13 transmissions, find the probability that at least 4.",
+    "parameters": {
+      "n": 13,
+      "p": 0.05,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B91",
+    "distribution": "Binomial",
+    "text": "A factory manufactures bulbs. The probability that a bulb is defective is 0.02. If a random sample of 23 bulbs is selected, find the probability that at least 4.",
+    "parameters": {
+      "n": 23,
+      "p": 0.02,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Factory Defects"
+  },
+  {
+    "id": "B92",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.09. For a batch of 14 transactions, find the probability that exactly 6.",
+    "parameters": {
+      "n": 14,
+      "p": 0.09,
+      "x": 6
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B93",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 9 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is at least 7.",
+    "parameters": {
+      "n": 9,
+      "p": 0.5,
+      "x": 7
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B94",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.12. For a batch of 21 transactions, find the probability that at most 3.",
+    "parameters": {
+      "n": 21,
+      "p": 0.12,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B95",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.06. For a batch of 24 transactions, find the probability that less than 5.",
+    "parameters": {
+      "n": 24,
+      "p": 0.06,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B96",
+    "distribution": "Binomial",
+    "text": "An IoT weather monitoring device sends data packets periodically. The probability of a sensor transmission failing to connect is 0.04. Out of 10 transmissions, find the probability that at most 5.",
+    "parameters": {
+      "n": 10,
+      "p": 0.04,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "B97",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.09. For a batch of 30 transactions, find the probability that less than 8.",
+    "parameters": {
+      "n": 30,
+      "p": 0.09,
+      "x": 8
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B98",
+    "distribution": "Binomial",
+    "text": "An e-commerce platform observes that the probability of a customer transaction being returned for refund is 0.12. For a batch of 18 transactions, find the probability that at most 8.",
+    "parameters": {
+      "n": 18,
+      "p": 0.12,
+      "x": 8
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "B99",
+    "distribution": "Binomial",
+    "text": "A coin is tossed 6 times. The probability of a toss landing heads is 0.5. Find the probability that the number of heads is more than 5.",
+    "parameters": {
+      "n": 6,
+      "p": 0.5,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Coin Toss"
+  },
+  {
+    "id": "B100",
+    "distribution": "Binomial",
+    "text": "A pharmaceutical drug has a success rate where the probability of a patient experiencing side effects is 0.08. In a random trial of 9 patients, find the probability that at most 5.",
+    "parameters": {
+      "n": 9,
+      "p": 0.08,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "P1",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 1.0 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is exactly 0.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 0
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P2",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 2.0 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is exactly 4.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 4
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P3",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 2.0 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is more than 5.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P4",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 2.0 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is less than 3.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 3
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P5",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 1.0 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is exactly 0.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 0
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P6",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 1.4 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is more than 1.",
+    "parameters": {
+      "lambda": 1.4,
+      "x": 1
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P7",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 0.8 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is exactly 1.",
+    "parameters": {
+      "lambda": 0.8,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P8",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 1.2 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is more than 3.",
+    "parameters": {
+      "lambda": 1.2,
+      "x": 3
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P9",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 6.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is less than 5.",
+    "parameters": {
+      "lambda": 6.5,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P10",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 7.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is less than 8.",
+    "parameters": {
+      "lambda": 7.5,
+      "x": 8
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P11",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 5.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is less than 2.",
+    "parameters": {
+      "lambda": 5.5,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P12",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 1.6 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is at least 1.",
+    "parameters": {
+      "lambda": 1.6,
+      "x": 1
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P13",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 5.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is at least 3.",
+    "parameters": {
+      "lambda": 5.5,
+      "x": 3
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P14",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 1.0 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is at most 2.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 2
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P15",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 2.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is more than 2.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 2
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P16",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 2.5 server requests per minute. Find the probability that in any given minute, the number of requests is at most 1.",
+    "parameters": {
+      "lambda": 2.5,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P17",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 3.0 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is at most 1.",
+    "parameters": {
+      "lambda": 3.0,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P18",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 4.5 server requests per minute. Find the probability that in any given minute, the number of requests is at least 6.",
+    "parameters": {
+      "lambda": 4.5,
+      "x": 6
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P19",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 5.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is exactly 6.",
+    "parameters": {
+      "lambda": 5.5,
+      "x": 6
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P20",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 2.0 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is more than 3.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 3
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P21",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 0.5 anomaly alerts per day. Find the probability that in any given day, the number of alerts is less than 3.",
+    "parameters": {
+      "lambda": 0.5,
+      "x": 3
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P22",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 4.0 server requests per minute. Find the probability that in any given minute, the number of requests is less than 4.",
+    "parameters": {
+      "lambda": 4.0,
+      "x": 4
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P23",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 2.4 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is more than 5.",
+    "parameters": {
+      "lambda": 2.4,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P24",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 3.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is at most 3.",
+    "parameters": {
+      "lambda": 3.5,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P25",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 2.5 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is exactly 3.",
+    "parameters": {
+      "lambda": 2.5,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P26",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 1.8 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is at most 3.",
+    "parameters": {
+      "lambda": 1.8,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P27",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 1.2 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is more than 4.",
+    "parameters": {
+      "lambda": 1.2,
+      "x": 4
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P28",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 4.5 server requests per minute. Find the probability that in any given minute, the number of requests is exactly 0.",
+    "parameters": {
+      "lambda": 4.5,
+      "x": 0
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P29",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 2.0 anomaly alerts per day. Find the probability that in any given day, the number of alerts is less than 1.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P30",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 0.5 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is less than 2.",
+    "parameters": {
+      "lambda": 0.5,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P31",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 1.5 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is at least 3.",
+    "parameters": {
+      "lambda": 1.5,
+      "x": 3
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P32",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 4.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is at least 6.",
+    "parameters": {
+      "lambda": 4.0,
+      "x": 6
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P33",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 1.6 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is less than 0.",
+    "parameters": {
+      "lambda": 1.6,
+      "x": 0
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P34",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 5.5 server requests per minute. Find the probability that in any given minute, the number of requests is at least 0.",
+    "parameters": {
+      "lambda": 5.5,
+      "x": 0
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P35",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 0.5 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is exactly 0.",
+    "parameters": {
+      "lambda": 0.5,
+      "x": 0
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P36",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 1.0 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is more than 0.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 0
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P37",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 1.0 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is less than 1.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P38",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 0.75 anomaly alerts per day. Find the probability that in any given day, the number of alerts is less than 1.",
+    "parameters": {
+      "lambda": 0.75,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P39",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 1.5 anomaly alerts per day. Find the probability that in any given day, the number of alerts is at most 2.",
+    "parameters": {
+      "lambda": 1.5,
+      "x": 2
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P40",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 6.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is at most 1.",
+    "parameters": {
+      "lambda": 6.5,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P41",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 1.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is exactly 4.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 4
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P42",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 3.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is less than 5.",
+    "parameters": {
+      "lambda": 3.0,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P43",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 3.0 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is exactly 1.",
+    "parameters": {
+      "lambda": 3.0,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P44",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 7.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is at most 10.",
+    "parameters": {
+      "lambda": 7.5,
+      "x": 10
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P45",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 3.5 server requests per minute. Find the probability that in any given minute, the number of requests is more than 6.",
+    "parameters": {
+      "lambda": 3.5,
+      "x": 6
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P46",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 6.0 server requests per minute. Find the probability that in any given minute, the number of requests is at least 0.",
+    "parameters": {
+      "lambda": 6.0,
+      "x": 0
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P47",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 5.0 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is exactly 5.",
+    "parameters": {
+      "lambda": 5.0,
+      "x": 5
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P48",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 7.0 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is exactly 5.",
+    "parameters": {
+      "lambda": 7.0,
+      "x": 5
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P49",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 2.2 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is less than 0.",
+    "parameters": {
+      "lambda": 2.2,
+      "x": 0
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P50",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 3.5 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is less than 6.",
+    "parameters": {
+      "lambda": 3.5,
+      "x": 6
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P51",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 1.0 anomaly alerts per day. Find the probability that in any given day, the number of alerts is at most 3.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P52",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 2.5 anomaly alerts per day. Find the probability that in any given day, the number of alerts is at least 5.",
+    "parameters": {
+      "lambda": 2.5,
+      "x": 5
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P53",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 6.0 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is less than 7.",
+    "parameters": {
+      "lambda": 6.0,
+      "x": 7
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P54",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 3.0 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is at least 4.",
+    "parameters": {
+      "lambda": 3.0,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P55",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 4.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is exactly 3.",
+    "parameters": {
+      "lambda": 4.0,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P56",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 2.5 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is less than 1.",
+    "parameters": {
+      "lambda": 2.5,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P57",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 6.5 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is at least 6.",
+    "parameters": {
+      "lambda": 6.5,
+      "x": 6
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P58",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 5.0 server requests per minute. Find the probability that in any given minute, the number of requests is at most 5.",
+    "parameters": {
+      "lambda": 5.0,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P59",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 1.4 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is at least 2.",
+    "parameters": {
+      "lambda": 1.4,
+      "x": 2
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P60",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 2.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is at least 4.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P61",
+    "distribution": "Poisson",
+    "text": "An online luxury store receives an average of 2.0 high-value purchase orders per hour. Find the probability that in a randomly chosen hour, the number of orders is at most 4.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 4
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "P62",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 3.0 server requests per minute. Find the probability that in any given minute, the number of requests is less than 5.",
+    "parameters": {
+      "lambda": 3.0,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P63",
+    "distribution": "Poisson",
+    "text": "A fiber optic communication line experiences an average of 2.4 network transmission dropouts per hour. Find the probability that during a specific hour, the number of dropouts is less than 1.",
+    "parameters": {
+      "lambda": 2.4,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "P64",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 2.25 anomaly alerts per day. Find the probability that in any given day, the number of alerts is exactly 3.",
+    "parameters": {
+      "lambda": 2.25,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P65",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 3.5 server requests per minute. Find the probability that in any given minute, the number of requests is less than 1.",
+    "parameters": {
+      "lambda": 3.5,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P66",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 1.25 anomaly alerts per day. Find the probability that in any given day, the number of alerts is more than 2.",
+    "parameters": {
+      "lambda": 1.25,
+      "x": 2
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P67",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 2.5 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is more than 4.",
+    "parameters": {
+      "lambda": 2.5,
+      "x": 4
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P68",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 2.5 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is more than 5.",
+    "parameters": {
+      "lambda": 2.5,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P69",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 2.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is less than 5.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P70",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 2.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is at most 2.",
+    "parameters": {
+      "lambda": 2.0,
+      "x": 2
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P71",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 3.0 server requests per minute. Find the probability that in any given minute, the number of requests is exactly 2.",
+    "parameters": {
+      "lambda": 3.0,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P72",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 2.5 anomaly alerts per day. Find the probability that in any given day, the number of alerts is at most 5.",
+    "parameters": {
+      "lambda": 2.5,
+      "x": 5
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P73",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 1.0 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is at least 3.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 3
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P74",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 2.75 anomaly alerts per day. Find the probability that in any given day, the number of alerts is more than 4.",
+    "parameters": {
+      "lambda": 2.75,
+      "x": 4
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P75",
+    "distribution": "Poisson",
+    "text": "A tropical region experiences an average of 1.0 severe thunderstorms per month during the monsoon season. Find the probability that in a given month, the number of storms is at least 1.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 1
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Rainfall"
+  },
+  {
+    "id": "P76",
+    "distribution": "Poisson",
+    "text": "A busy traffic intersection reports an average of 1.5 minor accidents per day. Find the probability that on a randomly selected day, the number of accidents is at least 1.",
+    "parameters": {
+      "lambda": 1.5,
+      "x": 1
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Traffic Accidents"
+  },
+  {
+    "id": "P77",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 5.5 server requests per minute. Find the probability that in any given minute, the number of requests is at least 2.",
+    "parameters": {
+      "lambda": 5.5,
+      "x": 2
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P78",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 1.5 server requests per minute. Find the probability that in any given minute, the number of requests is at least 4.",
+    "parameters": {
+      "lambda": 1.5,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "P79",
+    "distribution": "Poisson",
+    "text": "An industrial IoT network monitoring sensor reports an average of 1.0 anomaly alerts per day. Find the probability that in any given day, the number of alerts is exactly 3.",
+    "parameters": {
+      "lambda": 1.0,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "P80",
+    "distribution": "Poisson",
+    "text": "A high-performance cloud server receives an average of 6.0 server requests per minute. Find the probability that in any given minute, the number of requests is less than 4.",
+    "parameters": {
+      "lambda": 6.0,
+      "x": 4
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Cloud Server Requests"
+  },
+  {
+    "id": "G1",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.2. Find the probability that the first defective switch is detected on within the first 3 trials (at most 3 trials).",
+    "parameters": {
+      "p": 0.2,
+      "x": 3
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G2",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on the 4th trial.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 4
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Dice"
+  },
+  {
+    "id": "G3",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on the 4th trial.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 4
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Dice"
+  },
+  {
+    "id": "G4",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.28. Find the probability that the first sample containing the antibody is the the 6th trial.",
+    "parameters": {
+      "p": 0.28,
+      "x": 6
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G5",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.3. Find the probability that the sensor connects successfully on takes at least 5 trials.",
+    "parameters": {
+      "p": 0.3,
+      "x": 5
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G6",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on takes more than 1 trials.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 1
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Dice"
+  },
+  {
+    "id": "G7",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.25. Find the probability that the first defective switch is detected on takes more than 5 trials.",
+    "parameters": {
+      "p": 0.25,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G8",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.6. Find the probability that the sensor connects successfully on takes fewer than 4 trials.",
+    "parameters": {
+      "p": 0.6,
+      "x": 4
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G9",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.15. Find the probability that the first defective switch is detected on takes fewer than 5 trials.",
+    "parameters": {
+      "p": 0.15,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G10",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.8. Find the probability that the first successful transmission occurs on the 5th trial.",
+    "parameters": {
+      "p": 0.8,
+      "x": 5
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G11",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.31. Find the probability that the first sample containing the antibody is the within the first 1 trials (at most 1 trials).",
+    "parameters": {
+      "p": 0.31,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G12",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.15 for each order. Find the probability that the first checkout with a referral code is the the 3th trial.",
+    "parameters": {
+      "p": 0.15,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G13",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.35. Find the probability that the sensor connects successfully on takes more than 2 trials.",
+    "parameters": {
+      "p": 0.35,
+      "x": 2
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G14",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on takes fewer than 1 trials.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Dice"
+  },
+  {
+    "id": "G15",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.25. Find the probability that the first defective switch is detected on takes at least 4 trials.",
+    "parameters": {
+      "p": 0.25,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G16",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on takes at least 3 trials.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 3
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Dice"
+  },
+  {
+    "id": "G17",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.4 for each order. Find the probability that the first checkout with a referral code is the the 4th trial.",
+    "parameters": {
+      "p": 0.4,
+      "x": 4
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G18",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.15 for each order. Find the probability that the first checkout with a referral code is the takes more than 3 trials.",
+    "parameters": {
+      "p": 0.15,
+      "x": 3
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G19",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.4 for each order. Find the probability that the first checkout with a referral code is the takes fewer than 2 trials.",
+    "parameters": {
+      "p": 0.4,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G20",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on within the first 6 trials (at most 6 trials).",
+    "parameters": {
+      "p": 0.1667,
+      "x": 6
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Dice"
+  },
+  {
+    "id": "G21",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.65. Find the probability that the first successful transmission occurs on the 1th trial.",
+    "parameters": {
+      "p": 0.65,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G22",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.4. Find the probability that the sensor connects successfully on takes more than 5 trials.",
+    "parameters": {
+      "p": 0.4,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G23",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.75. Find the probability that the first successful transmission occurs on takes fewer than 1 trials.",
+    "parameters": {
+      "p": 0.75,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G24",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.2 for each order. Find the probability that the first checkout with a referral code is the takes fewer than 6 trials.",
+    "parameters": {
+      "p": 0.2,
+      "x": 6
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G25",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.8. Find the probability that the first successful transmission occurs on takes fewer than 5 trials.",
+    "parameters": {
+      "p": 0.8,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G26",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.05. Find the probability that the first defective switch is detected on the 5th trial.",
+    "parameters": {
+      "p": 0.05,
+      "x": 5
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G27",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.15. Find the probability that the first defective switch is detected on takes at least 5 trials.",
+    "parameters": {
+      "p": 0.15,
+      "x": 5
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G28",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on takes more than 2 trials.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 2
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Dice"
+  },
+  {
+    "id": "G29",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.08. Find the probability that the first sample containing the antibody is the takes at least 6 trials.",
+    "parameters": {
+      "p": 0.08,
+      "x": 6
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G30",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.09. Find the probability that the first sample containing the antibody is the takes fewer than 2 trials.",
+    "parameters": {
+      "p": 0.09,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G31",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.28. Find the probability that the first sample containing the antibody is the takes at least 4 trials.",
+    "parameters": {
+      "p": 0.28,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G32",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.5. Find the probability that the sensor connects successfully on takes fewer than 6 trials.",
+    "parameters": {
+      "p": 0.5,
+      "x": 6
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G33",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on takes fewer than 3 trials.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 3
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Dice"
+  },
+  {
+    "id": "G34",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.7. Find the probability that the first successful transmission occurs on the 6th trial.",
+    "parameters": {
+      "p": 0.7,
+      "x": 6
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G35",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.45. Find the probability that the sensor connects successfully on takes fewer than 4 trials.",
+    "parameters": {
+      "p": 0.45,
+      "x": 4
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G36",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.85. Find the probability that the first successful transmission occurs on takes more than 4 trials.",
+    "parameters": {
+      "p": 0.85,
+      "x": 4
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G37",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on takes at least 1 trials.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 1
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Dice"
+  },
+  {
+    "id": "G38",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.7. Find the probability that the first successful transmission occurs on takes fewer than 1 trials.",
+    "parameters": {
+      "p": 0.7,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G39",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.34. Find the probability that the first sample containing the antibody is the takes more than 1 trials.",
+    "parameters": {
+      "p": 0.34,
+      "x": 1
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G40",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.2. Find the probability that the first defective switch is detected on within the first 1 trials (at most 1 trials).",
+    "parameters": {
+      "p": 0.2,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G41",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.19. Find the probability that the first sample containing the antibody is the takes fewer than 5 trials.",
+    "parameters": {
+      "p": 0.19,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G42",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.25 for each order. Find the probability that the first checkout with a referral code is the within the first 1 trials (at most 1 trials).",
+    "parameters": {
+      "p": 0.25,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G43",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.8. Find the probability that the first successful transmission occurs on takes at least 2 trials.",
+    "parameters": {
+      "p": 0.8,
+      "x": 2
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G44",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.2. Find the probability that the first defective switch is detected on the 1th trial.",
+    "parameters": {
+      "p": 0.2,
+      "x": 1
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G45",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.3 for each order. Find the probability that the first checkout with a referral code is the within the first 2 trials (at most 2 trials).",
+    "parameters": {
+      "p": 0.3,
+      "x": 2
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G46",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.8. Find the probability that the first successful transmission occurs on takes more than 1 trials.",
+    "parameters": {
+      "p": 0.8,
+      "x": 1
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G47",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.05. Find the probability that the first defective switch is detected on the 2th trial.",
+    "parameters": {
+      "p": 0.05,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G48",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.05. Find the probability that the first defective switch is detected on within the first 6 trials (at most 6 trials).",
+    "parameters": {
+      "p": 0.05,
+      "x": 6
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G49",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.15. Find the probability that the first defective switch is detected on takes at least 5 trials.",
+    "parameters": {
+      "p": 0.15,
+      "x": 5
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G50",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.2. Find the probability that the first defective switch is detected on within the first 4 trials (at most 4 trials).",
+    "parameters": {
+      "p": 0.2,
+      "x": 4
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G51",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.25. Find the probability that the first defective switch is detected on takes fewer than 2 trials.",
+    "parameters": {
+      "p": 0.25,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G52",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.6. Find the probability that the sensor connects successfully on within the first 6 trials (at most 6 trials).",
+    "parameters": {
+      "p": 0.6,
+      "x": 6
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G53",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on takes at least 4 trials.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 4
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Dice"
+  },
+  {
+    "id": "G54",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.16. Find the probability that the first sample containing the antibody is the takes at least 1 trials.",
+    "parameters": {
+      "p": 0.16,
+      "x": 1
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G55",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.2 for each order. Find the probability that the first checkout with a referral code is the takes more than 5 trials.",
+    "parameters": {
+      "p": 0.2,
+      "x": 5
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G56",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.25 for each order. Find the probability that the first checkout with a referral code is the takes fewer than 2 trials.",
+    "parameters": {
+      "p": 0.25,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G57",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.23. Find the probability that the first sample containing the antibody is the takes at least 3 trials.",
+    "parameters": {
+      "p": 0.23,
+      "x": 3
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G58",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.32. Find the probability that the first sample containing the antibody is the takes fewer than 5 trials.",
+    "parameters": {
+      "p": 0.32,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G59",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.15. Find the probability that the first defective switch is detected on within the first 2 trials (at most 2 trials).",
+    "parameters": {
+      "p": 0.15,
+      "x": 2
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G60",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.2. Find the probability that the first sample containing the antibody is the takes fewer than 2 trials.",
+    "parameters": {
+      "p": 0.2,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G61",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on takes fewer than 6 trials.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 6
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Dice"
+  },
+  {
+    "id": "G62",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.4 for each order. Find the probability that the first checkout with a referral code is the takes fewer than 4 trials.",
+    "parameters": {
+      "p": 0.4,
+      "x": 4
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G63",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.4 for each order. Find the probability that the first checkout with a referral code is the within the first 6 trials (at most 6 trials).",
+    "parameters": {
+      "p": 0.4,
+      "x": 6
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Medium",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G64",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.05. Find the probability that the first defective switch is detected on takes more than 2 trials.",
+    "parameters": {
+      "p": 0.05,
+      "x": 2
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G65",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.18. Find the probability that the first sample containing the antibody is the takes fewer than 1 trials.",
+    "parameters": {
+      "p": 0.18,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G66",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on within the first 1 trials (at most 1 trials).",
+    "parameters": {
+      "p": 0.1667,
+      "x": 1
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Dice"
+  },
+  {
+    "id": "G67",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.1. Find the probability that the first defective switch is detected on takes fewer than 1 trials.",
+    "parameters": {
+      "p": 0.1,
+      "x": 1
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G68",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.7. Find the probability that the first successful transmission occurs on takes fewer than 5 trials.",
+    "parameters": {
+      "p": 0.7,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G69",
+    "distribution": "Geometric",
+    "text": "An online retailer checks customer checkouts. The probability of receiving a customer referral code is 0.1 for each order. Find the probability that the first checkout with a referral code is the takes more than 3 trials.",
+    "parameters": {
+      "p": 0.1,
+      "x": 3
+    },
+    "expression": "P(X>x)",
+    "difficulty": "Easy",
+    "category": "Online Orders"
+  },
+  {
+    "id": "G70",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.15. Find the probability that the first defective switch is detected on takes fewer than 6 trials.",
+    "parameters": {
+      "p": 0.15,
+      "x": 6
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G71",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.09. Find the probability that the first sample containing the antibody is the the 5th trial.",
+    "parameters": {
+      "p": 0.09,
+      "x": 5
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G72",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.4. Find the probability that the sensor connects successfully on the 2th trial.",
+    "parameters": {
+      "p": 0.4,
+      "x": 2
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G73",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.05. Find the probability that the first defective switch is detected on the 6th trial.",
+    "parameters": {
+      "p": 0.05,
+      "x": 6
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G74",
+    "distribution": "Geometric",
+    "text": "A quality inspector tests mechanical switches one by one. The probability of finding a critical failure (detecting a defective switch) on any single test is 0.1. Find the probability that the first defective switch is detected on takes at least 6 trials.",
+    "parameters": {
+      "p": 0.1,
+      "x": 6
+    },
+    "expression": "P(X>=x)",
+    "difficulty": "Medium",
+    "category": "Machine Failure"
+  },
+  {
+    "id": "G75",
+    "distribution": "Geometric",
+    "text": "A standard six-sided die is rolled repeatedly until success. The probability of rolling a six on any single roll is 0.1667. Find the probability that the first success occurs on the 3th trial.",
+    "parameters": {
+      "p": 0.1667,
+      "x": 3
+    },
+    "expression": "P(X=x)",
+    "difficulty": "Easy",
+    "category": "Dice"
+  },
+  {
+    "id": "G76",
+    "distribution": "Geometric",
+    "text": "A wireless packet radio network node retries packet transmissions. The probability of successfully transmitting a packet on any attempt is 0.7. Find the probability that the first successful transmission occurs on takes fewer than 3 trials.",
+    "parameters": {
+      "p": 0.7,
+      "x": 3
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Network Packet Transmission"
+  },
+  {
+    "id": "G77",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.35. Find the probability that the sensor connects successfully on takes fewer than 5 trials.",
+    "parameters": {
+      "p": 0.35,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G78",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.29. Find the probability that the first sample containing the antibody is the within the first 2 trials (at most 2 trials).",
+    "parameters": {
+      "p": 0.29,
+      "x": 2
+    },
+    "expression": "P(X<=x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  },
+  {
+    "id": "G79",
+    "distribution": "Geometric",
+    "text": "An IoT temperature sensor attempts to connect to a smart gateway. The probability of successfully establishing a connection on any individual attempt is 0.25. Find the probability that the sensor connects successfully on takes fewer than 5 trials.",
+    "parameters": {
+      "p": 0.25,
+      "x": 5
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Medium",
+    "category": "IoT Sensors"
+  },
+  {
+    "id": "G80",
+    "distribution": "Geometric",
+    "text": "A medical research laboratory screens blood samples for a specific rare antibody. The probability of finding a patient with rare antibodies in any random sample is 0.29. Find the probability that the first sample containing the antibody is the takes fewer than 2 trials.",
+    "parameters": {
+      "p": 0.29,
+      "x": 2
+    },
+    "expression": "P(X<x)",
+    "difficulty": "Easy",
+    "category": "Medical Testing"
+  }
+]

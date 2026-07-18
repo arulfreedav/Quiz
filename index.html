@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probability Distribution Self-Evaluation System</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="app-container">
+        <!-- ================= HOME VIEW ================= -->
+        <section id="home-view" class="view active">
+            <div class="welcome-card glass-card">
+                <div class="logo-area animate-fade-in">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                </div>
+                <h1 class="main-title">Probability Distribution Self-Evaluation Examination</h1>
+                <h2 class="sub-title">Department of Computer Science and Engineering</h2>
+                
+                <form id="login-form" class="login-form">
+                    <div class="input-group">
+                        <label for="student-name">Student Full Name</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-user input-icon"></i>
+                            <input type="text" id="student-name" placeholder="Enter your full name" required autocomplete="off">
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="reg-no">Register Number</label>
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-id-card input-icon"></i>
+                            <input type="text" id="reg-no" placeholder="Enter your register number" required autocomplete="off">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Examination Mode</label>
+                        <div class="mode-selector">
+                            <label class="mode-option">
+                                <input type="radio" name="exam-mode" value="practice" checked>
+                                <span class="mode-card">
+                                    <span class="mode-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
+                                    <span class="mode-title">Practice Mode</span>
+                                    <span class="mode-desc">Instant feedback, formulas, and step-by-step solutions. For learning.</span>
+                                </span>
+                            </label>
+                            <label class="mode-option">
+                                <input type="radio" name="exam-mode" value="assessment">
+                                <span class="mode-card">
+                                    <span class="mode-icon"><i class="fa-solid fa-file-signature"></i></span>
+                                    <span class="mode-title">Assessment Mode</span>
+                                    <span class="mode-desc">Standard exam. Results revealed after submission. 30 min timer.</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="start-exam-btn" class="btn btn-primary btn-block" disabled>
+                        <span>Start Examination</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+
+                <div class="footer-actions">
+                    <button id="faculty-dashboard-btn" class="btn btn-text">
+                        <i class="fa-solid fa-lock"></i> Faculty Dashboard Portal
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= EXAM VIEW ================= -->
+        <section id="exam-view" class="view">
+            <!-- Header Bar -->
+            <header class="exam-header glass-card">
+                <div class="student-info-summary">
+                    <span class="info-tag"><i class="fa-solid fa-user-graduate"></i> <strong id="header-student-name"></strong></span>
+                    <span class="info-tag"><i class="fa-solid fa-hashtag"></i> <span id="header-reg-no"></span></span>
+                    <span class="info-tag mode-badge" id="header-mode-badge">Practice</span>
+                </div>
+                <div class="timer-container" id="exam-timer-container">
+                    <i class="fa-solid fa-hourglass-half"></i>
+                    <span id="timer-display">30:00</span>
+                </div>
+            </header>
+
+            <div class="exam-layout">
+                <!-- Navigation Grid Sidebar -->
+                <aside class="sidebar-card glass-card">
+                    <h3 class="sidebar-title">Exam Questions</h3>
+                    <div class="question-nav-grid" id="question-nav-grid">
+                        <!-- Questions buttons 1 to 10 generated in JS -->
+                    </div>
+                    
+                    <div class="progress-section">
+                        <div class="progress-labels">
+                            <span>Total Progress</span>
+                            <span id="progress-percent">0%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="progress-bar-fill"></div>
+                        </div>
+                    </div>
+
+                    <button id="submit-exam-btn" class="btn btn-success btn-block mt-4">
+                        <i class="fa-solid fa-paper-plane"></i> Submit Examination
+                    </button>
+                </aside>
+
+                <!-- Question Main Card -->
+                <main class="question-main">
+                    <div class="question-card glass-card" id="question-card">
+                        <div class="question-card-header">
+                            <span class="question-num-badge" id="question-num-badge">Question 1 of 10</span>
+                            <span class="question-category-badge" id="question-category-badge">Category</span>
+                        </div>
+
+                        <div class="question-text-box">
+                            <p id="question-text">Question text goes here...</p>
+                        </div>
+
+                        <!-- 4-Stage Container -->
+                        <div class="stages-container">
+                            <!-- STAGE 1: Distribution Identification -->
+                            <div class="stage-box active" id="stage-1">
+                                <div class="stage-header">
+                                    <span class="stage-badge">Stage 1 of 4</span>
+                                    <h4>Which probability distribution should be used? <span class="stage-marks">(1 Mark)</span></h4>
+                                </div>
+                                <div class="stage-body">
+                                    <div class="options-grid">
+                                        <button class="btn btn-outline option-btn" data-value="Binomial">Binomial Distribution</button>
+                                        <button class="btn btn-outline option-btn" data-value="Poisson">Poisson Distribution</button>
+                                        <button class="btn btn-outline option-btn" data-value="Geometric">Geometric Distribution</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- STAGE 2: Parameter Identification -->
+                            <div class="stage-box" id="stage-2">
+                                <div class="stage-header">
+                                    <span class="stage-badge">Stage 2 of 4</span>
+                                    <h4>Identify the parameters of the distribution: <span class="stage-marks">(1 Mark)</span></h4>
+                                </div>
+                                <div class="stage-body">
+                                    <div class="parameters-form" id="parameters-form">
+                                        <!-- Rendered dynamically by JS based on selection -->
+                                    </div>
+                                    <button id="save-params-btn" class="btn btn-secondary mt-2">
+                                        Confirm Parameters
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- STAGE 3: Probability Expression -->
+                            <div class="stage-box" id="stage-3">
+                                <div class="stage-header">
+                                    <span class="stage-badge">Stage 3 of 4</span>
+                                    <h4>Which probability expression matches the question? <span class="stage-marks">(1 Mark)</span></h4>
+                                </div>
+                                <div class="stage-body">
+                                    <div class="options-grid">
+                                        <button class="btn btn-outline expression-btn" data-value="P(X=x)">P(X = x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X<=x)">P(X &le; x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X>=x)">P(X &ge; x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X<x)">P(X &lt; x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X>x)">P(X &gt; x)</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- STAGE 4: Final Probability Calculation -->
+                            <div class="stage-box" id="stage-4">
+                                <div class="stage-header">
+                                    <span class="stage-badge">Stage 4 of 4</span>
+                                    <h4>Enter the final calculated probability: <span class="stage-marks">(1 Mark)</span></h4>
+                                </div>
+                                <div class="stage-body">
+                                    <div class="final-answer-wrapper">
+                                        <input type="text" id="final-answer-input" placeholder="e.g. 0.2345 or 469/2000" autocomplete="off">
+                                        <button id="check-answer-btn" class="btn btn-primary">Save Answer</button>
+                                    </div>
+                                    <p class="input-hint"><i class="fa-solid fa-circle-info"></i> Decimals or simplified fraction values are accepted. (Tolerance &plusmn;0.0001)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Practice Mode Explanation Panel -->
+                        <div class="practice-feedback-card hidden" id="practice-feedback-card">
+                            <div class="feedback-heading">
+                                <i class="fa-solid fa-circle-check feedback-success-icon"></i>
+                                <h3>Step-by-Step Solution Breakdown</h3>
+                            </div>
+                            <div class="feedback-content" id="feedback-content">
+                                <!-- Generated Dynamically in JS -->
+                            </div>
+                        </div>
+
+                        <!-- Navigation Controls -->
+                        <div class="question-nav-controls">
+                            <button id="prev-question-btn" class="btn btn-outline">
+                                <i class="fa-solid fa-arrow-left"></i> Previous
+                            </button>
+                            <button id="next-question-btn" class="btn btn-outline">
+                                Next <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </section>
+
+        <!-- ================= RESULTS VIEW ================= -->
+        <section id="results-view" class="view">
+            <div class="results-card glass-card">
+                <div class="results-badge-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h1 class="results-title">Examination Submitted Successfully</h1>
+                
+                <div class="student-meta-details">
+                    <p><strong>Student Name:</strong> <span id="res-student-name">John Doe</span></p>
+                    <p><strong>Register Number:</strong> <span id="res-reg-no">CSE001</span></p>
+                    <p><strong>Test Mode:</strong> <span id="res-mode">Practice Mode</span></p>
+                </div>
+
+                <div class="results-metrics-grid">
+                    <div class="metric-card score-main">
+                        <span class="metric-label">Total Score</span>
+                        <span class="metric-value" id="res-total-score">36/40</span>
+                        <span class="metric-percentage" id="res-percentage">90%</span>
+                    </div>
+                    <div class="metric-card grade-card">
+                        <span class="metric-label">Grade Received</span>
+                        <span class="metric-value grade-val" id="res-grade">Excellent</span>
+                    </div>
+                </div>
+
+                <h3 class="breakdown-title">Topic-wise Performance Breakdown</h3>
+                <div class="topic-breakdown-list">
+                    <div class="topic-row">
+                        <div class="topic-info">
+                            <span class="topic-name">Binomial Distribution</span>
+                            <span class="topic-score" id="res-binomial-score">15/16</span>
+                        </div>
+                        <div class="topic-bar-bg"><div class="topic-bar-fill binomial-bg" id="res-binomial-fill" style="width: 93%;"></div></div>
+                    </div>
+                    <div class="topic-row">
+                        <div class="topic-info">
+                            <span class="topic-name">Poisson Distribution</span>
+                            <span class="topic-score" id="res-poisson-score">10/12</span>
+                        </div>
+                        <div class="topic-bar-bg"><div class="topic-bar-fill poisson-bg" id="res-poisson-fill" style="width: 83%;"></div></div>
+                    </div>
+                    <div class="topic-row">
+                        <div class="topic-info">
+                            <span class="topic-name">Geometric Distribution</span>
+                            <span class="topic-score" id="res-geometric-score">11/12</span>
+                        </div>
+                        <div class="topic-bar-bg"><div class="topic-bar-fill geometric-bg" id="res-geometric-fill" style="width: 91%;"></div></div>
+                    </div>
+                </div>
+
+                <div class="results-actions">
+                    <button id="restart-exam-btn" class="btn btn-primary">
+                        <i class="fa-solid fa-rotate-right"></i> Back to Home
+                    </button>
+                    <button id="view-sheet-btn" class="btn btn-secondary hidden" target="_blank">
+                        <i class="fa-solid fa-table"></i> Open Google Sheet
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FACULTY DASHBOARD VIEW ================= -->
+        <section id="dashboard-view" class="view">
+            <div class="dashboard-container glass-card">
+                <header class="dashboard-header">
+                    <div>
+                        <h1 class="dashboard-title"><i class="fa-solid fa-chart-line text-indigo"></i> Faculty Analytics Dashboard</h1>
+                        <p class="dashboard-subtitle">Self-Evaluation Results Analysis</p>
+                    </div>
+                    <div class="dashboard-actions">
+                        <button id="download-excel-btn" class="btn btn-success">
+                            <i class="fa-solid fa-file-excel"></i> Download Excel (.xlsx)
+                        </button>
+                        <button id="close-dashboard-btn" class="btn btn-outline">
+                            <i class="fa-solid fa-arrow-left"></i> Exit Dashboard
+                        </button>
+                    </div>
+                </header>
+
+                <!-- Dashboard Stats Grid -->
+                <div class="dashboard-stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-icon bg-indigo-light text-indigo"><i class="fa-solid fa-users"></i></span>
+                        <div class="stat-details">
+                            <span class="stat-val" id="dash-total-students">0</span>
+                            <span class="stat-lbl">Students Evaluated</span>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-icon bg-success-light text-success"><i class="fa-solid fa-award"></i></span>
+                        <div class="stat-details">
+                            <span class="stat-val text-success" id="dash-highest-score">0/40</span>
+                            <span class="stat-lbl">Highest Score</span>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-icon bg-danger-light text-danger"><i class="fa-solid fa-circle-down"></i></span>
+                        <div class="stat-details">
+                            <span class="stat-val text-danger" id="dash-lowest-score">0/40</span>
+                            <span class="stat-lbl">Lowest Score</span>
+                        </div>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-icon bg-warning-light text-warning"><i class="fa-solid fa-calculator"></i></span>
+                        <div class="stat-details">
+                            <span class="stat-val" id="dash-average-score">0.0%</span>
+                            <span class="stat-lbl">Average Score</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Distribution and Question Breakdown -->
+                <div class="dashboard-graphs-grid">
+                    <div class="graph-card">
+                        <h3>Distribution Performance Breakdown</h3>
+                        <div class="dist-performance-chart">
+                            <div class="chart-bar-container">
+                                <span class="chart-label">Binomial</span>
+                                <div class="chart-bar-bg"><div class="chart-bar-fill binomial-bg" id="dash-binomial-bar" style="width: 0%;"></div></div>
+                                <span class="chart-score" id="dash-binomial-score">0%</span>
+                            </div>
+                            <div class="chart-bar-container">
+                                <span class="chart-label">Poisson</span>
+                                <div class="chart-bar-bg"><div class="chart-bar-fill poisson-bg" id="dash-poisson-bar" style="width: 0%;"></div></div>
+                                <span class="chart-score" id="dash-poisson-score">0%</span>
+                            </div>
+                            <div class="chart-bar-container">
+                                <span class="chart-label">Geometric</span>
+                                <div class="chart-bar-bg"><div class="chart-bar-fill geometric-bg" id="dash-geometric-bar" style="width: 0%;"></div></div>
+                                <span class="chart-score" id="dash-geometric-score">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="graph-card">
+                        <h3>Question-wise Difficulty Index</h3>
+                        <div class="question-trouble-indicators" id="dash-question-trouble-container">
+                            <!-- Dynamically list questions showing percent incorrect -->
+                            <p class="placeholder-text">Load records to display trouble analysis</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Records List -->
+                <div class="records-card">
+                    <div class="records-header">
+                        <h3>Individual Candidates Records</h3>
+                        <div class="search-box-wrapper">
+                            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                            <input type="text" id="student-search" placeholder="Search by Register No or Name...">
+                        </div>
+                    </div>
+                    
+                    <div class="table-container">
+                        <table class="students-table" id="students-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Register No</th>
+                                    <th>Student Name</th>
+                                    <th>Mode</th>
+                                    <th>Binomial</th>
+                                    <th>Poisson</th>
+                                    <th>Geometric</th>
+                                    <th>Total Marks</th>
+                                    <th>Percentage</th>
+                                    <th>Grade</th>
+                                </tr>
+                            </thead>
+                            <tbody id="student-records-tbody">
+                                <tr>
+                                    <td colspan="10" class="no-records">No student evaluation records found. Ensure Google Sheets is linked.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ================= FACULTY LOGIN MODAL ================= -->
+    <div class="modal-overlay" id="passcode-modal">
+        <div class="modal-card glass-card">
+            <div class="modal-header">
+                <h3>Faculty Authentication</h3>
+                <button class="modal-close" id="close-modal-btn"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="faculty-login-form">
+                <p class="modal-desc">Please enter the faculty access passcode to access the Analytics Dashboard.</p>
+                <div class="input-group">
+                    <label for="faculty-passcode">Access Passcode</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-key input-icon"></i>
+                        <input type="password" id="faculty-passcode" placeholder="Enter passcode" required>
+                    </div>
+                    <span id="login-error-msg" class="error-msg hidden">Incorrect passcode. Try again.</span>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Authenticate</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main JavaScript Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
