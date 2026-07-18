@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,12 +8,15 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <!-- FontAwesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Main Style -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <!-- Background Elements -->
     <div class="bg-glow bg-glow-1"></div>
@@ -27,23 +31,25 @@
                         <i class="fa-solid fa-graduation-cap"></i>
                     </div>
                 </div>
-                <h1 class="main-title">Probability Distribution Self-Evaluation Examination</h1>
-                <h2 class="sub-title">Department of Computer Science and Engineering</h2>
-                
+                <h1 class="main-title">Discrete Probability Distribution Self-Evaluation Examination</h1>
+                <h2 class="sub-title">Department of Pure and Applied Mathematics</h2>
+
                 <form id="login-form" class="login-form">
                     <div class="input-group">
                         <label for="student-name">Student Full Name</label>
                         <div class="input-wrapper">
                             <i class="fa-solid fa-user input-icon"></i>
-                            <input type="text" id="student-name" placeholder="Enter your full name" required autocomplete="off">
+                            <input type="text" id="student-name" placeholder="Enter your full name" required
+                                autocomplete="off">
                         </div>
                     </div>
-                    
+
                     <div class="input-group">
                         <label for="reg-no">Register Number</label>
                         <div class="input-wrapper">
                             <i class="fa-solid fa-id-card input-icon"></i>
-                            <input type="text" id="reg-no" placeholder="Enter your register number" required autocomplete="off">
+                            <input type="text" id="reg-no" placeholder="Enter your register number" required
+                                autocomplete="off">
                         </div>
                     </div>
 
@@ -55,7 +61,8 @@
                                 <span class="mode-card">
                                     <span class="mode-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
                                     <span class="mode-title">Practice Mode</span>
-                                    <span class="mode-desc">Instant feedback, formulas, and step-by-step solutions. For learning.</span>
+                                    <span class="mode-desc">Instant feedback, formulas, and step-by-step solutions. For
+                                        learning.</span>
                                 </span>
                             </label>
                             <label class="mode-option">
@@ -63,7 +70,8 @@
                                 <span class="mode-card">
                                     <span class="mode-icon"><i class="fa-solid fa-file-signature"></i></span>
                                     <span class="mode-title">Assessment Mode</span>
-                                    <span class="mode-desc">Standard exam. Results revealed after submission. 30 min timer.</span>
+                                    <span class="mode-desc">Standard exam. Results revealed after submission. 30 min
+                                        timer.</span>
                                 </span>
                             </label>
                         </div>
@@ -88,7 +96,8 @@
             <!-- Header Bar -->
             <header class="exam-header glass-card">
                 <div class="student-info-summary">
-                    <span class="info-tag"><i class="fa-solid fa-user-graduate"></i> <strong id="header-student-name"></strong></span>
+                    <span class="info-tag"><i class="fa-solid fa-user-graduate"></i> <strong
+                            id="header-student-name"></strong></span>
                     <span class="info-tag"><i class="fa-solid fa-hashtag"></i> <span id="header-reg-no"></span></span>
                     <span class="info-tag mode-badge" id="header-mode-badge">Practice</span>
                 </div>
@@ -105,7 +114,7 @@
                     <div class="question-nav-grid" id="question-nav-grid">
                         <!-- Questions buttons 1 to 10 generated in JS -->
                     </div>
-                    
+
                     <div class="progress-section">
                         <div class="progress-labels">
                             <span>Total Progress</span>
@@ -139,13 +148,17 @@
                             <div class="stage-box active" id="stage-1">
                                 <div class="stage-header">
                                     <span class="stage-badge">Stage 1 of 4</span>
-                                    <h4>Which probability distribution should be used? <span class="stage-marks">(1 Mark)</span></h4>
+                                    <h4>Which probability distribution should be used? <span class="stage-marks">(1
+                                            Mark)</span></h4>
                                 </div>
                                 <div class="stage-body">
                                     <div class="options-grid">
-                                        <button class="btn btn-outline option-btn" data-value="Binomial">Binomial Distribution</button>
-                                        <button class="btn btn-outline option-btn" data-value="Poisson">Poisson Distribution</button>
-                                        <button class="btn btn-outline option-btn" data-value="Geometric">Geometric Distribution</button>
+                                        <button class="btn btn-outline option-btn" data-value="Binomial">Binomial
+                                            Distribution</button>
+                                        <button class="btn btn-outline option-btn" data-value="Poisson">Poisson
+                                            Distribution</button>
+                                        <button class="btn btn-outline option-btn" data-value="Geometric">Geometric
+                                            Distribution</button>
                                     </div>
                                 </div>
                             </div>
@@ -154,7 +167,8 @@
                             <div class="stage-box" id="stage-2">
                                 <div class="stage-header">
                                     <span class="stage-badge">Stage 2 of 4</span>
-                                    <h4>Identify the parameters of the distribution: <span class="stage-marks">(1 Mark)</span></h4>
+                                    <h4>Identify the parameters of the distribution: <span class="stage-marks">(1
+                                            Mark)</span></h4>
                                 </div>
                                 <div class="stage-body">
                                     <div class="parameters-form" id="parameters-form">
@@ -170,15 +184,21 @@
                             <div class="stage-box" id="stage-3">
                                 <div class="stage-header">
                                     <span class="stage-badge">Stage 3 of 4</span>
-                                    <h4>Which probability expression matches the question? <span class="stage-marks">(1 Mark)</span></h4>
+                                    <h4>Which probability expression matches the question? <span class="stage-marks">(1
+                                            Mark)</span></h4>
                                 </div>
                                 <div class="stage-body">
                                     <div class="options-grid">
-                                        <button class="btn btn-outline expression-btn" data-value="P(X=x)">P(X = x)</button>
-                                        <button class="btn btn-outline expression-btn" data-value="P(X<=x)">P(X &le; x)</button>
-                                        <button class="btn btn-outline expression-btn" data-value="P(X>=x)">P(X &ge; x)</button>
-                                        <button class="btn btn-outline expression-btn" data-value="P(X<x)">P(X &lt; x)</button>
-                                        <button class="btn btn-outline expression-btn" data-value="P(X>x)">P(X &gt; x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X=x)">P(X =
+                                            x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X<=x)">P(X &le;
+                                            x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X>=x)">P(X &ge;
+                                            x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X<x)">P(X &lt;
+                                            x)</button>
+                                        <button class="btn btn-outline expression-btn" data-value="P(X>x)">P(X &gt;
+                                            x)</button>
                                     </div>
                                 </div>
                             </div>
@@ -187,14 +207,17 @@
                             <div class="stage-box" id="stage-4">
                                 <div class="stage-header">
                                     <span class="stage-badge">Stage 4 of 4</span>
-                                    <h4>Enter the final calculated probability: <span class="stage-marks">(1 Mark)</span></h4>
+                                    <h4>Enter the final calculated probability: <span class="stage-marks">(1
+                                            Mark)</span></h4>
                                 </div>
                                 <div class="stage-body">
                                     <div class="final-answer-wrapper">
-                                        <input type="text" id="final-answer-input" placeholder="e.g. 0.2345 or 469/2000" autocomplete="off">
+                                        <input type="text" id="final-answer-input" placeholder="e.g. 0.2345 or 469/2000"
+                                            autocomplete="off">
                                         <button id="check-answer-btn" class="btn btn-primary">Save Answer</button>
                                     </div>
-                                    <p class="input-hint"><i class="fa-solid fa-circle-info"></i> Decimals or simplified fraction values are accepted. (Tolerance &plusmn;0.0001)</p>
+                                    <p class="input-hint"><i class="fa-solid fa-circle-info"></i> Decimals or simplified
+                                        fraction values are accepted. (Tolerance &plusmn;0.0001)</p>
                                 </div>
                             </div>
                         </div>
@@ -231,7 +254,7 @@
                     <i class="fa-solid fa-circle-check"></i>
                 </div>
                 <h1 class="results-title">Examination Submitted Successfully</h1>
-                
+
                 <div class="student-meta-details">
                     <p><strong>Student Name:</strong> <span id="res-student-name">John Doe</span></p>
                     <p><strong>Register Number:</strong> <span id="res-reg-no">CSE001</span></p>
@@ -257,21 +280,27 @@
                             <span class="topic-name">Binomial Distribution</span>
                             <span class="topic-score" id="res-binomial-score">15/16</span>
                         </div>
-                        <div class="topic-bar-bg"><div class="topic-bar-fill binomial-bg" id="res-binomial-fill" style="width: 93%;"></div></div>
+                        <div class="topic-bar-bg">
+                            <div class="topic-bar-fill binomial-bg" id="res-binomial-fill" style="width: 93%;"></div>
+                        </div>
                     </div>
                     <div class="topic-row">
                         <div class="topic-info">
                             <span class="topic-name">Poisson Distribution</span>
                             <span class="topic-score" id="res-poisson-score">10/12</span>
                         </div>
-                        <div class="topic-bar-bg"><div class="topic-bar-fill poisson-bg" id="res-poisson-fill" style="width: 83%;"></div></div>
+                        <div class="topic-bar-bg">
+                            <div class="topic-bar-fill poisson-bg" id="res-poisson-fill" style="width: 83%;"></div>
+                        </div>
                     </div>
                     <div class="topic-row">
                         <div class="topic-info">
                             <span class="topic-name">Geometric Distribution</span>
                             <span class="topic-score" id="res-geometric-score">11/12</span>
                         </div>
-                        <div class="topic-bar-bg"><div class="topic-bar-fill geometric-bg" id="res-geometric-fill" style="width: 91%;"></div></div>
+                        <div class="topic-bar-bg">
+                            <div class="topic-bar-fill geometric-bg" id="res-geometric-fill" style="width: 91%;"></div>
+                        </div>
                     </div>
                 </div>
 
@@ -291,7 +320,8 @@
             <div class="dashboard-container glass-card">
                 <header class="dashboard-header">
                     <div>
-                        <h1 class="dashboard-title"><i class="fa-solid fa-chart-line text-indigo"></i> Faculty Analytics Dashboard</h1>
+                        <h1 class="dashboard-title"><i class="fa-solid fa-chart-line text-indigo"></i> Faculty Analytics
+                            Dashboard</h1>
                         <p class="dashboard-subtitle">Self-Evaluation Results Analysis</p>
                     </div>
                     <div class="dashboard-actions">
@@ -321,14 +351,16 @@
                         </div>
                     </div>
                     <div class="stat-box">
-                        <span class="stat-icon bg-danger-light text-danger"><i class="fa-solid fa-circle-down"></i></span>
+                        <span class="stat-icon bg-danger-light text-danger"><i
+                                class="fa-solid fa-circle-down"></i></span>
                         <div class="stat-details">
                             <span class="stat-val text-danger" id="dash-lowest-score">0/40</span>
                             <span class="stat-lbl">Lowest Score</span>
                         </div>
                     </div>
                     <div class="stat-box">
-                        <span class="stat-icon bg-warning-light text-warning"><i class="fa-solid fa-calculator"></i></span>
+                        <span class="stat-icon bg-warning-light text-warning"><i
+                                class="fa-solid fa-calculator"></i></span>
                         <div class="stat-details">
                             <span class="stat-val" id="dash-average-score">0.0%</span>
                             <span class="stat-lbl">Average Score</span>
@@ -343,17 +375,26 @@
                         <div class="dist-performance-chart">
                             <div class="chart-bar-container">
                                 <span class="chart-label">Binomial</span>
-                                <div class="chart-bar-bg"><div class="chart-bar-fill binomial-bg" id="dash-binomial-bar" style="width: 0%;"></div></div>
+                                <div class="chart-bar-bg">
+                                    <div class="chart-bar-fill binomial-bg" id="dash-binomial-bar" style="width: 0%;">
+                                    </div>
+                                </div>
                                 <span class="chart-score" id="dash-binomial-score">0%</span>
                             </div>
                             <div class="chart-bar-container">
                                 <span class="chart-label">Poisson</span>
-                                <div class="chart-bar-bg"><div class="chart-bar-fill poisson-bg" id="dash-poisson-bar" style="width: 0%;"></div></div>
+                                <div class="chart-bar-bg">
+                                    <div class="chart-bar-fill poisson-bg" id="dash-poisson-bar" style="width: 0%;">
+                                    </div>
+                                </div>
                                 <span class="chart-score" id="dash-poisson-score">0%</span>
                             </div>
                             <div class="chart-bar-container">
                                 <span class="chart-label">Geometric</span>
-                                <div class="chart-bar-bg"><div class="chart-bar-fill geometric-bg" id="dash-geometric-bar" style="width: 0%;"></div></div>
+                                <div class="chart-bar-bg">
+                                    <div class="chart-bar-fill geometric-bg" id="dash-geometric-bar" style="width: 0%;">
+                                    </div>
+                                </div>
                                 <span class="chart-score" id="dash-geometric-score">0%</span>
                             </div>
                         </div>
@@ -377,7 +418,7 @@
                             <input type="text" id="student-search" placeholder="Search by Register No or Name...">
                         </div>
                     </div>
-                    
+
                     <div class="table-container">
                         <table class="students-table" id="students-table">
                             <thead>
@@ -396,7 +437,8 @@
                             </thead>
                             <tbody id="student-records-tbody">
                                 <tr>
-                                    <td colspan="10" class="no-records">No student evaluation records found. Ensure Google Sheets is linked.</td>
+                                    <td colspan="10" class="no-records">No student evaluation records found. Ensure
+                                        Google Sheets is linked.</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -431,4 +473,5 @@
     <!-- Main JavaScript Application Logic -->
     <script src="app.js"></script>
 </body>
+
 </html>
