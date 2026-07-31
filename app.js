@@ -15,7 +15,7 @@ let state = {
     questions: [],    // 10 active questions
     answers: [],      // Student answers for each of the 10 questions
     currentQuestionIndex: 0,
-    timeRemaining: 30 * 60, // 30 minutes in seconds
+    timeRemaining: 60 * 60, // 60 minutes in seconds
     timerInterval: null,
     questionTimerInterval: null,
     timeSpentOnCurrent: 0,
@@ -348,7 +348,7 @@ function initializeExam(name, reg, mode) {
     state.mode = mode;
     state.isSubmitted = false;
     state.currentQuestionIndex = 0;
-    state.timeRemaining = 30 * 60; // 30 mins
+    state.timeRemaining = 60 * 60; // 60 mins
 
     // Select questions randomly: 4 Binomial, 3 Poisson, 3 Geometric
     const binomials = questionBank.filter(q => q.distribution === "Binomial");
@@ -484,7 +484,7 @@ function loadQuestion(index) {
 
     // Update Labels
     document.getElementById("question-num-badge").textContent = `Question ${index + 1} of 10`;
-    document.getElementById("question-category-badge").textContent = `${question.distribution} • ${question.category}`;
+    document.getElementById("question-category-badge").textContent = `${question.category}`;
     document.getElementById("question-text").textContent = question.text;
 
     // Reset all stage states
@@ -512,9 +512,11 @@ function loadQuestion(index) {
 }
 
 function resetStageUIElements() {
-    // Stage 1 Reset
+    // Stage 1 Reset — must be 'active' so pointer-events are enabled (CSS: .stage-box has pointer-events:none by default)
+    document.getElementById("stage-1").className = "stage-box active";
     document.querySelectorAll("#stage-1 .option-btn").forEach(btn => {
         btn.className = "btn btn-outline option-btn";
+        btn.disabled = false;
     });
     // Stage 2 Reset
     document.getElementById("parameters-form").innerHTML = "";
@@ -523,12 +525,17 @@ function resetStageUIElements() {
     // Stage 3 Reset
     document.querySelectorAll("#stage-3 .expression-btn").forEach(btn => {
         btn.className = "btn btn-outline expression-btn";
+        btn.disabled = false;
     });
     document.getElementById("stage-3").className = "stage-box locked";
 
     // Stage 4 Reset
-    document.getElementById("final-answer-input").value = "";
-    document.getElementById("final-answer-input").className = "";
+    const finalInput = document.getElementById("final-answer-input");
+    finalInput.value = "";
+    finalInput.className = "";
+    finalInput.disabled = false;
+    const checkBtn = document.getElementById("check-answer-btn");
+    checkBtn.disabled = false;
     document.getElementById("stage-4").className = "stage-box locked";
 }
 
